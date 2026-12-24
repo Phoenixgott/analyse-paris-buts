@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-22T11:53:41Z",
+ "genere_le": "2026-12-24T11:47:21Z",
  "source": "football-data.co.uk (résultats, scores à la pause, cotes moyennes et maximales Plus/Moins 2,5)",
  "methode": "Walk-forward hebdomadaire : le modèle est ajusté sur les seuls matchs antérieurs au lundi de la semaine prédite ; évaluation sur la saison précédente et la saison en cours.",
  "configurations": [
@@ -7,248 +7,248 @@
    "demi_vie": 240,
    "prior": 20,
    "actuelle": true,
-   "n": 8641,
+   "n": 8643,
    "brier": {
     "over_0_5": 0.0593,
     "over_1_5": 0.1734,
     "over_2_5": 0.2443,
-    "over_3_5": 0.2124,
-    "over_4_5": 0.1286,
+    "over_3_5": 0.2125,
+    "over_4_5": 0.1287,
     "over_5_5": 0.0638,
     "mt_over_0_5": 0.2019,
     "mt_over_1_5": 0.228
    },
    "log_loss": {
-    "over_0_5": 0.2355,
-    "over_1_5": 0.5299,
+    "over_0_5": 0.2354,
+    "over_1_5": 0.5298,
     "over_2_5": 0.6815,
-    "over_3_5": 0.6153,
-    "over_4_5": 0.4225,
+    "over_3_5": 0.6154,
+    "over_4_5": 0.4227,
     "over_5_5": 0.2456,
     "mt_over_0_5": 0.5932,
     "mt_over_1_5": 0.6483
    },
-   "brier_moyen_1_5_a_3_5": 0.21,
+   "brier_moyen_1_5_a_3_5": 0.2101,
    "marche": {
-    "n": 7562,
+    "n": 7564,
     "brier_modele": 0.2456,
-    "brier_marche": 0.2409,
+    "brier_marche": 0.2408,
     "log_loss_modele": 0.6842,
-    "log_loss_marche": 0.6745
+    "log_loss_marche": 0.6744
    },
    "value": {
-    "paris": 2942,
-    "profit": -263.12,
-    "roi": -0.0894
+    "paris": 2944,
+    "profit": -265.12,
+    "roi": -0.0901
    }
   },
   {
    "demi_vie": 60,
    "prior": 1,
    "actuelle": false,
-   "n": 8641,
+   "n": 8643,
    "brier": {
     "over_0_5": 0.0605,
     "over_1_5": 0.1798,
-    "over_2_5": 0.2538,
+    "over_2_5": 0.2537,
     "over_3_5": 0.2202,
     "over_4_5": 0.1335,
     "over_5_5": 0.0658,
-    "mt_over_0_5": 0.206,
+    "mt_over_0_5": 0.2059,
     "mt_over_1_5": 0.2329
    },
    "log_loss": {
-    "over_0_5": 0.2419,
-    "over_1_5": 0.5461,
+    "over_0_5": 0.2418,
+    "over_1_5": 0.546,
     "over_2_5": 0.7031,
-    "over_3_5": 0.6366,
-    "over_4_5": 0.4405,
+    "over_3_5": 0.6367,
+    "over_4_5": 0.4406,
     "over_5_5": 0.2567,
-    "mt_over_0_5": 0.6026,
-    "mt_over_1_5": 0.6597
+    "mt_over_0_5": 0.6025,
+    "mt_over_1_5": 0.6596
    },
    "brier_moyen_1_5_a_3_5": 0.2179,
    "marche": {
-    "n": 7562,
+    "n": 7564,
     "brier_modele": 0.2551,
-    "brier_marche": 0.2409,
+    "brier_marche": 0.2408,
     "log_loss_modele": 0.7059,
-    "log_loss_marche": 0.6745
+    "log_loss_marche": 0.6744
    },
    "value": {
-    "paris": 4273,
-    "profit": -222.35,
-    "roi": -0.052
+    "paris": 4275,
+    "profit": -224.35,
+    "roi": -0.0525
    }
   },
   {
    "demi_vie": 120,
    "prior": 1,
    "actuelle": false,
-   "n": 8641,
+   "n": 8643,
    "brier": {
     "over_0_5": 0.0599,
     "over_1_5": 0.177,
     "over_2_5": 0.2498,
-    "over_3_5": 0.2168,
+    "over_3_5": 0.2169,
     "over_4_5": 0.1311,
-    "over_5_5": 0.0647,
+    "over_5_5": 0.0646,
     "mt_over_0_5": 0.2042,
     "mt_over_1_5": 0.2304
    },
    "log_loss": {
     "over_0_5": 0.2388,
-    "over_1_5": 0.5389,
+    "over_1_5": 0.5388,
     "over_2_5": 0.6938,
-    "over_3_5": 0.6274,
-    "over_4_5": 0.4316,
-    "over_5_5": 0.2508,
-    "mt_over_0_5": 0.5984,
+    "over_3_5": 0.6275,
+    "over_4_5": 0.4318,
+    "over_5_5": 0.2507,
+    "mt_over_0_5": 0.5983,
     "mt_over_1_5": 0.654
    },
-   "brier_moyen_1_5_a_3_5": 0.2145,
+   "brier_moyen_1_5_a_3_5": 0.2146,
    "marche": {
-    "n": 7562,
-    "brier_modele": 0.2513,
-    "brier_marche": 0.2409,
-    "log_loss_modele": 0.6969,
-    "log_loss_marche": 0.6745
+    "n": 7564,
+    "brier_modele": 0.2512,
+    "brier_marche": 0.2408,
+    "log_loss_modele": 0.6968,
+    "log_loss_marche": 0.6744
    },
    "value": {
-    "paris": 4137,
-    "profit": -279.92,
-    "roi": -0.0677
+    "paris": 4138,
+    "profit": -280.92,
+    "roi": -0.0679
    }
   },
   {
    "demi_vie": 240,
    "prior": 1,
    "actuelle": false,
-   "n": 8641,
+   "n": 8643,
    "brier": {
     "over_0_5": 0.0597,
     "over_1_5": 0.1761,
     "over_2_5": 0.2486,
-    "over_3_5": 0.2158,
-    "over_4_5": 0.1303,
+    "over_3_5": 0.2159,
+    "over_4_5": 0.1304,
     "over_5_5": 0.0643,
     "mt_over_0_5": 0.2035,
-    "mt_over_1_5": 0.2296
+    "mt_over_1_5": 0.2295
    },
    "log_loss": {
-    "over_0_5": 0.2378,
+    "over_0_5": 0.2377,
     "over_1_5": 0.5364,
-    "over_2_5": 0.691,
+    "over_2_5": 0.6909,
     "over_3_5": 0.6248,
-    "over_4_5": 0.4287,
-    "over_5_5": 0.2491,
-    "mt_over_0_5": 0.5967,
+    "over_4_5": 0.4289,
+    "over_5_5": 0.249,
+    "mt_over_0_5": 0.5966,
     "mt_over_1_5": 0.6522
    },
    "brier_moyen_1_5_a_3_5": 0.2135,
    "marche": {
-    "n": 7562,
+    "n": 7564,
     "brier_modele": 0.2501,
-    "brier_marche": 0.2409,
+    "brier_marche": 0.2408,
     "log_loss_modele": 0.6941,
-    "log_loss_marche": 0.6745
+    "log_loss_marche": 0.6744
    },
    "value": {
-    "paris": 3976,
-    "profit": -248.06,
-    "roi": -0.0624
+    "paris": 3977,
+    "profit": -249.06,
+    "roi": -0.0626
    }
   },
   {
    "demi_vie": 240,
    "prior": 5,
    "actuelle": false,
-   "n": 8641,
+   "n": 8643,
    "brier": {
     "over_0_5": 0.0595,
-    "over_1_5": 0.1748,
+    "over_1_5": 0.1747,
     "over_2_5": 0.2464,
     "over_3_5": 0.214,
     "over_4_5": 0.1294,
     "over_5_5": 0.064,
-    "mt_over_0_5": 0.2027,
-    "mt_over_1_5": 0.2287
+    "mt_over_0_5": 0.2026,
+    "mt_over_1_5": 0.2286
    },
    "log_loss": {
     "over_0_5": 0.2365,
-    "over_1_5": 0.5331,
-    "over_2_5": 0.686,
-    "over_3_5": 0.6195,
-    "over_4_5": 0.4253,
+    "over_1_5": 0.533,
+    "over_2_5": 0.6859,
+    "over_3_5": 0.6196,
+    "over_4_5": 0.4254,
     "over_5_5": 0.247,
-    "mt_over_0_5": 0.5948,
-    "mt_over_1_5": 0.65
+    "mt_over_0_5": 0.5947,
+    "mt_over_1_5": 0.6499
    },
    "brier_moyen_1_5_a_3_5": 0.2117,
    "marche": {
-    "n": 7562,
+    "n": 7564,
     "brier_modele": 0.2478,
-    "brier_marche": 0.2409,
+    "brier_marche": 0.2408,
     "log_loss_modele": 0.6888,
-    "log_loss_marche": 0.6745
+    "log_loss_marche": 0.6744
    },
    "value": {
-    "paris": 3616,
-    "profit": -239.48,
-    "roi": -0.0662
+    "paris": 3617,
+    "profit": -240.48,
+    "roi": -0.0665
    }
   },
   {
    "demi_vie": 240,
    "prior": 10,
    "actuelle": false,
-   "n": 8641,
+   "n": 8643,
    "brier": {
     "over_0_5": 0.0594,
     "over_1_5": 0.174,
     "over_2_5": 0.2452,
-    "over_3_5": 0.213,
-    "over_4_5": 0.1289,
+    "over_3_5": 0.2131,
+    "over_4_5": 0.129,
     "over_5_5": 0.0639,
     "mt_over_0_5": 0.2022,
     "mt_over_1_5": 0.2282
    },
    "log_loss": {
     "over_0_5": 0.2359,
-    "over_1_5": 0.5312,
-    "over_2_5": 0.6834,
-    "over_3_5": 0.6169,
-    "over_4_5": 0.4235,
-    "over_5_5": 0.2461,
-    "mt_over_0_5": 0.5939,
+    "over_1_5": 0.5311,
+    "over_2_5": 0.6833,
+    "over_3_5": 0.617,
+    "over_4_5": 0.4237,
+    "over_5_5": 0.246,
+    "mt_over_0_5": 0.5938,
     "mt_over_1_5": 0.6489
    },
-   "brier_moyen_1_5_a_3_5": 0.2107,
+   "brier_moyen_1_5_a_3_5": 0.2108,
    "marche": {
-    "n": 7562,
+    "n": 7564,
     "brier_modele": 0.2465,
-    "brier_marche": 0.2409,
+    "brier_marche": 0.2408,
     "log_loss_modele": 0.6861,
-    "log_loss_marche": 0.6745
+    "log_loss_marche": 0.6744
    },
    "value": {
-    "paris": 3293,
-    "profit": -280.25,
-    "roi": -0.0851
+    "paris": 3294,
+    "profit": -281.25,
+    "roi": -0.0854
    }
   },
   {
    "demi_vie": 365,
    "prior": 20,
    "actuelle": false,
-   "n": 8641,
+   "n": 8643,
    "brier": {
     "over_0_5": 0.0593,
     "over_1_5": 0.1735,
     "over_2_5": 0.2445,
     "over_3_5": 0.2126,
-    "over_4_5": 0.1286,
-    "over_5_5": 0.0639,
+    "over_4_5": 0.1287,
+    "over_5_5": 0.0638,
     "mt_over_0_5": 0.2019,
     "mt_over_1_5": 0.228
    },
@@ -256,24 +256,24 @@
     "over_0_5": 0.2355,
     "over_1_5": 0.53,
     "over_2_5": 0.6819,
-    "over_3_5": 0.6157,
-    "over_4_5": 0.4226,
+    "over_3_5": 0.6158,
+    "over_4_5": 0.4227,
     "over_5_5": 0.2457,
-    "mt_over_0_5": 0.5932,
-    "mt_over_1_5": 0.6484
+    "mt_over_0_5": 0.5931,
+    "mt_over_1_5": 0.6483
    },
    "brier_moyen_1_5_a_3_5": 0.2102,
    "marche": {
-    "n": 7562,
+    "n": 7564,
     "brier_modele": 0.2458,
-    "brier_marche": 0.2409,
+    "brier_marche": 0.2408,
     "log_loss_modele": 0.6846,
-    "log_loss_marche": 0.6745
+    "log_loss_marche": 0.6744
    },
    "value": {
-    "paris": 2997,
-    "profit": -246.63,
-    "roi": -0.0823
+    "paris": 2998,
+    "profit": -247.63,
+    "roi": -0.0826
    }
   }
  ],
@@ -340,14 +340,14 @@
     {
      "de": 0.7,
      "a": 0.8,
-     "n": 4883,
+     "n": 4884,
      "p_moy": 0.7534,
-     "frequence": 0.7626
+     "frequence": 0.7627
     },
     {
      "de": 0.8,
      "a": 0.9,
-     "n": 2407,
+     "n": 2408,
      "p_moy": 0.8306,
      "frequence": 0.8243
     },
@@ -398,16 +398,16 @@
     {
      "de": 0.5,
      "a": 0.6,
-     "n": 3624,
+     "n": 3625,
      "p_moy": 0.5476,
-     "frequence": 0.5728
+     "frequence": 0.573
     },
     {
      "de": 0.6,
      "a": 0.7,
-     "n": 1348,
-     "p_moy": 0.635,
-     "frequence": 0.6231
+     "n": 1349,
+     "p_moy": 0.6351,
+     "frequence": 0.6234
     },
     {
      "de": 0.7,
@@ -449,9 +449,9 @@
     {
      "de": 0.2,
      "a": 0.3,
-     "n": 3814,
+     "n": 3815,
      "p_moy": 0.2544,
-     "frequence": 0.2666
+     "frequence": 0.2668
     },
     {
      "de": 0.3,
@@ -463,9 +463,9 @@
     {
      "de": 0.4,
      "a": 0.5,
-     "n": 848,
+     "n": 849,
      "p_moy": 0.4341,
-     "frequence": 0.4269
+     "frequence": 0.4276
     },
     {
      "de": 0.5,
@@ -549,16 +549,16 @@
     {
      "de": 0.6,
      "a": 0.7,
-     "n": 3840,
-     "p_moy": 0.6661,
-     "frequence": 0.6919
+     "n": 3841,
+     "p_moy": 0.6662,
+     "frequence": 0.692
     },
     {
      "de": 0.7,
      "a": 0.8,
-     "n": 3573,
+     "n": 3574,
      "p_moy": 0.7335,
-     "frequence": 0.7425
+     "frequence": 0.7426
     },
     {
      "de": 0.8,
@@ -630,14 +630,14 @@
     {
      "de": 0.7,
      "a": 0.8,
-     "n": 4883,
+     "n": 4884,
      "p_moy": 0.7534,
-     "frequence": 0.7626
+     "frequence": 0.7627
     },
     {
      "de": 0.8,
      "a": 0.9,
-     "n": 2407,
+     "n": 2408,
      "p_moy": 0.8306,
      "frequence": 0.8243
     },
@@ -688,16 +688,16 @@
     {
      "de": 0.5,
      "a": 0.6,
-     "n": 3624,
+     "n": 3625,
      "p_moy": 0.5476,
-     "frequence": 0.5728
+     "frequence": 0.573
     },
     {
      "de": 0.6,
      "a": 0.7,
-     "n": 1348,
-     "p_moy": 0.635,
-     "frequence": 0.6231
+     "n": 1349,
+     "p_moy": 0.6351,
+     "frequence": 0.6234
     },
     {
      "de": 0.7,
@@ -739,9 +739,9 @@
     {
      "de": 0.2,
      "a": 0.3,
-     "n": 3814,
+     "n": 3815,
      "p_moy": 0.2544,
-     "frequence": 0.2666
+     "frequence": 0.2668
     },
     {
      "de": 0.3,
@@ -753,9 +753,9 @@
     {
      "de": 0.4,
      "a": 0.5,
-     "n": 848,
+     "n": 849,
      "p_moy": 0.4341,
-     "frequence": 0.4269
+     "frequence": 0.4276
     },
     {
      "de": 0.5,
@@ -839,16 +839,16 @@
     {
      "de": 0.6,
      "a": 0.7,
-     "n": 3840,
-     "p_moy": 0.6661,
-     "frequence": 0.6919
+     "n": 3841,
+     "p_moy": 0.6662,
+     "frequence": 0.692
     },
     {
      "de": 0.7,
      "a": 0.8,
-     "n": 3573,
+     "n": 3574,
      "p_moy": 0.7335,
-     "frequence": 0.7425
+     "frequence": 0.7426
     },
     {
      "de": 0.8,
@@ -1261,40 +1261,40 @@
   {
    "id": "pt-pl",
    "nom": "Primeira Liga",
-   "n": 438,
+   "n": 440,
    "depuis": "2025-08-08",
    "brier": {
-    "over_0_5": 0.0576,
-    "over_1_5": 0.1851,
-    "over_2_5": 0.2439,
-    "over_3_5": 0.2141,
-    "over_4_5": 0.0982,
-    "over_5_5": 0.0394,
-    "mt_over_0_5": 0.2097,
-    "mt_over_1_5": 0.2251
+    "over_0_5": 0.0574,
+    "over_1_5": 0.1845,
+    "over_2_5": 0.2436,
+    "over_3_5": 0.215,
+    "over_4_5": 0.0996,
+    "over_5_5": 0.0393,
+    "mt_over_0_5": 0.2091,
+    "mt_over_1_5": 0.2247
    },
    "log_loss": {
-    "over_0_5": 0.2294,
-    "over_1_5": 0.5557,
-    "over_2_5": 0.6808,
-    "over_3_5": 0.619,
-    "over_4_5": 0.345,
-    "over_5_5": 0.1713,
-    "mt_over_0_5": 0.61,
-    "mt_over_1_5": 0.6426
+    "over_0_5": 0.2286,
+    "over_1_5": 0.5542,
+    "over_2_5": 0.6802,
+    "over_3_5": 0.6209,
+    "over_4_5": 0.3485,
+    "over_5_5": 0.171,
+    "mt_over_0_5": 0.6087,
+    "mt_over_1_5": 0.6418
    },
    "brier_moyen_1_5_a_3_5": 0.2144,
    "marche": {
-    "n": 438,
-    "brier_modele": 0.2439,
-    "brier_marche": 0.2416,
-    "log_loss_modele": 0.6808,
-    "log_loss_marche": 0.676
+    "n": 440,
+    "brier_modele": 0.2436,
+    "brier_marche": 0.2411,
+    "log_loss_modele": 0.6802,
+    "log_loss_marche": 0.675
    },
    "value": {
-    "paris": 178,
-    "profit": -7.51,
-    "roi": -0.0422
+    "paris": 180,
+    "profit": -9.51,
+    "roi": -0.0528
    }
   },
   {
